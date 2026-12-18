@@ -1,0 +1,168 @@
+{
+  "Name": "2026-A3xx-Cockpit-Door-Panel",
+  "ConfigFiles": [
+    {
+      "Label": "New file",
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "button": {
+            "onPress": {
+              "Command": "2 (>L:S_PED_COCKPIT_DOOR)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "1 (>L:S_PED_COCKPIT_DOOR)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "SWITCH-AUX-1"
+          },
+          "GUID": "425e6315-5cb5-425b-b924-159c227fb413",
+          "Active": true,
+          "Name": "COCKPIT DOOR PANEL UNLOCK SWITCH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MEGA-2560-03-RGT",
+            "Serial": "SN-352-254"
+          }
+        },
+        {
+          "button": {
+            "onPress": {
+              "Command": "0 (>L:S_PED_COCKPIT_DOOR)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRelease": {
+              "Command": "1 (>L:S_PED_COCKPIT_DOOR)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "SWITCH-AUX-2"
+          },
+          "GUID": "e05b5f62-1be8-4503-bbf9-c5475f067e1d",
+          "Active": true,
+          "Name": "COCKPIT DOOR PANEL LOCK SWITCH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "MEGA-2560-03-RGT",
+            "Serial": "SN-352-254"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:S_PED_COCKPIT_DOOR)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "LED-OPEN",
+            "Pin": "LED-OPEN",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "DeviceType": "Output",
+          "DeviceName": "LED-OPEN",
+          "GUID": "7dc5d9f8-89dd-4a5b-bb73-32fe2a78eaf6",
+          "Active": true,
+          "Name": "COCKPIT DOOR PANEL OPEN LED",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MEGA-2560-03-RGT",
+            "Serial": "SN-352-254"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "0",
+                "ElseValue": "1",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0",
+              "Value": "(L:S_PED_COCKPIT_DOOR)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "LED-FAULT",
+            "Pin": "LED-FAULT",
+            "Brightness": 255,
+            "PwmMode": false,
+            "Type": "Output"
+          },
+          "DeviceType": "Output",
+          "DeviceName": "LED-FAULT",
+          "GUID": "4c90b62b-a77c-4bc0-a2f1-a71b42af88fd",
+          "Active": true,
+          "Name": "COCKPIT DOOR PANEL FAULT LED",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "MEGA-2560-03-RGT",
+            "Serial": "SN-352-254"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "0",
+                "ElseValue": "1",
+                "Active": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [
+    {
+      "Name": "Generic",
+      "Vendor": "Microsoft"
+    }
+  ],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.10"
+}

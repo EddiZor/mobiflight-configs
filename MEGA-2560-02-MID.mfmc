@@ -22,4 +22,6 @@
   <Output Name="COMPASS-LED" Pin="48" />
   <ShiftRegister Name="SHIFT-REG" LatchPin="14" ClockPin="15" DataPin="16" NumModules="2" />
   <Output Name="PWM-PIN" Pin="2" />
+  <Button Name="SWITCH-AUX-1" Pin="12" />
+  <Button Name="SWITCH-AUX-2" Pin="13" />
 </Config>

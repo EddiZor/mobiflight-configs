@@ -43,4 +43,8 @@
   <LcdDisplay Name="LCD-DSP-20-4" Address="37" Cols="20" Lines="4" />
   <Button Name="TCA-SPDBRK-ARM" Pin="8" />
   <ShiftRegister Name="SHIFT-REG" LatchPin="14" ClockPin="15" DataPin="16" NumModules="2" />
+  <Button Name="LOCK-SWITCH-1" Pin="12" />
+  <Button Name="LOCK-SWITCH-2" Pin="13" />
+  <Output Name="LED-OPEN" Pin="11" />
+  <Output Name="LED-FAULT" Pin="10" />
 </Config>
